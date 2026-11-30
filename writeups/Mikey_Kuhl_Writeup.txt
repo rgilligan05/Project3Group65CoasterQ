@@ -1,0 +1,16 @@
+One thing that changd from the spec was the addition of a WaitTimePredictor class and a Swing Interface. The predictor
+now uses a more reliable formula (LinReg) compared to the original one. The original one still acts as a fall back
+when the predictor doesn't have enough data or isn't working properly yet.
+
+The Swing Interface added a window displaying a roller coaster when you are on the ride to make it more interactive.
+I've used Swing before, but AI helped me work with gifs and displaying them with Swing.
+
+In Week 10, I though Seperation of Concerns was just making sure to seperate your test classes from your normal classes.
+Now, I realize that it goes deeper: making sure that the model, view and controller are seperated. The model never reads 
+or prints output, the controller never draws or writes anything, and the view never calls the model. This also helped
+keep the code more organized and planned throughout the project.
+
+However, the MVC model made it more tricky to plan out what methods classes had and what they were controlled.
+I originally wanted to put the RidingWindow in the Console, but that would break the MVC rule, so I created
+its own class.
+
