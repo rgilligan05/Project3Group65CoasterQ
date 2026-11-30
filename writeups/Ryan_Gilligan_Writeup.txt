@@ -1,0 +1,28 @@
+One thing that changed from our original spec was how we implemented the wait-time predictor.
+Originally, we planned to use several factors to predict wait times, but we decided to simplify
+the regression model by using queue length and historical wait times. We also kept the original
+wait-time formula as a backup for when there was not enough data. Another addition to our
+initial class design was the Swing window, which made the game more interactive when the
+player was riding a coaster.
+
+In Week 10, I thought separation of concerns was mainly about keeping different parts of the
+program organized. Now, I understand that each class should have its own responsibility.
+The model handles the logic, the view displays information, and the controller handles user
+commands. Keeping these separate made it easier to add new features and test our code without
+affecting other parts of the program.
+
+Adding the wait-time predictor showed me how useful MVC can be when making changes.
+We were able to add the prediction logic without making major changes to how the game was
+displayed. If I were to start over, I would include a separate WaitTimePredictor class in our
+original system diagram and plan how it would communicate with the other classes.
+
+One difficulty with MVC was figuring out which methods belonged in each class and how to pass
+information between them. Sometimes this felt like extra work, but keeping each class focused
+on its own responsibility made the code easier to understand and debug.
+
+Throughout the three projects, my approach to using GenAI changed. In Project 1, I mainly used
+it to help understand programming concepts. In Project 2, I started using it to help plan methods
+and identify test cases. In Project 3, I used it to help implement the wait-time predictor, debug
+code, and identify edge cases. One challenge was making sure AI was not hallucinating or adding
+unnecessary code. I learned that it is important to review its suggestions and understand the
+code before implementing them.
