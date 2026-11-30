@@ -1,6 +1,6 @@
 # Project3Group65CoasterQ
 # CoasterQ — Project 3, Group 65
-CS 2114 · Deliverable 4 (Second Prototype)
+CS 2114 · Deliverable 5 (Final Build)
 
 A console application where a player visits a roller coaster park. The player
 enters their name, height, and weight, joins a regular or VIP line, advances
@@ -23,6 +23,8 @@ To run the other tests, run `LinkedQueueTest.java`, `QueueEntryTest.java`,
 `GuestTest.java`, `CoasterTest.java`, `ParkSnapshotTest.java`,
 `ParkControllerTest.java`, `ConsoleViewTest.java`, and
 `WaitTimePredictorTest.java` as JUnit tests in Eclipse.
+To run the full test suite, right-click the test folder in Eclipse
+and select Run As > JUnit Test.
 
 Sample session: enter a name, height, and weight → `status` (view rides) →
 `predict 3` (view estimated wait time) → `join 3` (join ride 3) →
@@ -125,13 +127,11 @@ says riding.
 
 ### Stretch goals
 
-We completed the regression-based wait-time predictor that we planned
-as our Deliverable 4 change feature. We are not committing to any
-additional stretch goals for the final build.
+We completed two of our original stretch goals:
+Regression-based wait-time prediction using queue length and historical wait times.
+A Java Swing window that displays when the player is riding a coaster.
 
-We are continuing to leave out Swing animation and wait-dependent
-abandonment so we can focus on finishing and testing the current
-program.
+We did not implement wait-time-dependent abandonment, as we decided to keep the simulation simpler.
 
 ### Three-minute demonstration
 
@@ -180,6 +180,7 @@ program.
 | `ParkController.java` | Eyal | Eyal wrote command handling and helped integrate the prediction command |
 | `ParkControllerTest.java` | Eyal | Tested commands, invalid inputs, and prediction handling |
 | `Main.java` | Eyal | Connected the model, controller, and view to start the program |
+| `RidingWindow.java` | Mikey | Implemented the Swing window that displays when the player is riding a coaster |
 
 ### GenAI note
 
@@ -200,3 +201,5 @@ requirements.
 
 ChatGPT was also used to help debug issues with Node references and
 implementing JUnit 4 to make test cases.
+
+For Deliverable 5, we used ChatGPT to help review our code and prepare our final presentation. We used AI to make sure we met all the requirements in the rubric while checking its responses for incorrect information and unnecessary suggestions.
