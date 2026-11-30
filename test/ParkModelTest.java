@@ -93,12 +93,12 @@ public class ParkModelTest extends TestCase
         ParkSnapshot.RideInfo gemini = ride(park, 5);
         ParkSnapshot.RideInfo last = ride(park, 8);
 
-        assertEquals("Steel Vengeance", first.name);
+        assertEquals("Pantherian", first.name);
         assertTrue(first.hasVip);
         assertEquals(8, first.standardWait);
         assertEquals(8, first.vipWait);
 
-        assertEquals("Gemini", gemini.name);
+        assertEquals("Rapterra", gemini.name);
         assertFalse(gemini.hasVip);
         assertEquals(-1, gemini.vipWait);
 

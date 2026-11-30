@@ -70,6 +70,7 @@ public class ParkController
                 handleCommand(command);
             }
         }
+        view.close();
     }
 
 

@@ -1,13 +1,5 @@
-/CoasterTest.class
-/GuestTest.class
-/LinkedQueueTest.class
-/ParkControllerTest.class
-/ParkModelTest.class
-/ParkSnapshotTest.class
-/.gitignore
 /Coaster.class
 /ConsoleView.class
-/ConsoleViewTest.class
 /Guest.class
 /LinkedQueue$Node.class
 /LinkedQueue.class
@@ -18,6 +10,5 @@
 /ParkSnapshot$RideInfo.class
 /ParkSnapshot.class
 /QueueEntry.class
-/QueueEntryTest.class
 /WaitTimePredictor.class
-/WaitTimePredictorTest.class
+/RidingWindow.class

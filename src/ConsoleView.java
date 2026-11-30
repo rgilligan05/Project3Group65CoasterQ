@@ -10,8 +10,15 @@ import java.util.Scanner;
  */
 public class ConsoleView
 {
+    private static final String[] RIDING_GIFS = {"coaster.gif", "coaster2.gif"};
+
     private final Scanner input;
     private final PrintStream output;
+    private final RidingWindow ridingWindow = new RidingWindow(RIDING_GIFS);
+
+    // Used to detect rides that start and finish inside one advance.
+    private int lastTotalRides;
+    private boolean lastRiding;
 
     /**
      * Creates a console view.
@@ -78,7 +85,9 @@ public class ConsoleView
 
 
     /**
-     * Displays the current park and player information.
+     * Displays the current park and player information. Shows the
+     * "Now riding" window when the player is riding, or when a ride was
+     * completed since the last display without ever appearing as riding.
      *
      * @param snapshot the model's read-only park information
      */
@@ -135,6 +144,28 @@ public class ConsoleView
 
             output.println(line);
         }
+
+        boolean riding = "RIDING".equalsIgnoreCase(snapshot.playerState);
+
+        // A ride finished since the last display without ever being shown
+        // as RIDING, because it started and ended inside one advance.
+        boolean skippedRide = snapshot.totalRides > lastTotalRides
+            && !lastRiding;
+
+        ridingWindow.update(riding || skippedRide);
+
+        lastTotalRides = snapshot.totalRides;
+        lastRiding = riding;
+    }
+
+
+    /**
+     * Releases any resources the view is holding. Call when the
+     * session ends.
+     */
+    public void close()
+    {
+        ridingWindow.close();
     }
 
 
